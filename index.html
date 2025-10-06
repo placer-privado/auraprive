@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nuevo Estudio de Masajes – Bienestar & Relajación</title>
+  <meta name="description" content="Masajes de relajación, descontracturantes, deportivos, drenaje linfático, embarazadas y post-cirugía. Atención en consulta (Nueva Providencia 1881) y a domicilio. Parejas bienvenidas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>html{scroll-behavior:smooth} body{font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial}
+    .glass{background:rgba(255,255,255,.8);backdrop-filter:blur(8px)}
+  </style>
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"LocalBusiness","name":"Nuevo Estudio de Masajes","image":"/assets/logo.jpeg","telephone":"+56 9 6574 7615","email":"contacto@placerprivado.cl","address":{"@type":"PostalAddress","streetAddress":"Nueva Providencia 1881","addressLocality":"Providencia","addressCountry":"CL"},"url":"https://placerprivado.cl","priceRange":"$$","areaServed":"Santiago de Chile","sameAs":["https://wa.me/56965747615"]}
+  </script>
+</head>
+<body class="bg-[#FFF8E7] text-neutral-800">
+  <!-- Navbar -->
+  <header class="fixed top-0 inset-x-0 z-40 bg-white/70 backdrop-blur border-b border-black/5">
+    <nav class="mx-auto max-w-6xl px-4 flex items-center justify-between h-16">
+      <a href="#" class="font-semibold tracking-tight">Nuevo Estudio de Masajes</a>
+      <ul class="hidden md:flex items-center gap-6 text-sm">
+        <li><a href="#servicios" class="hover:opacity-70">Servicios</a></li>
+        <li><a href="#parejas" class="hover:opacity-70">Parejas</a></li>
+        <li><a href="#testimonios" class="hover:opacity-70">Testimonios</a></li>
+        <li><a href="#ubicacion" class="hover:opacity-70">Ubicación</a></li>
+        <li><a href="#contacto" class="hover:opacity-70">Contacto</a></li>
+      </ul>
+      <a href="#contacto" class="hidden md:inline-flex rounded-2xl bg-emerald-700 text-white px-4 py-2 text-sm font-medium shadow">Reservar hora</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="relative pt-28 pb-16 min-h-[70vh]">
+  <!-- Toggle -->
+  <div class="relative z-10 mx-auto max-w-6xl px-4 mb-4">
+    <div class="inline-flex rounded-2xl bg-white/70 backdrop-blur border border-black/5 shadow overflow-hidden">
+      <button id="heroA_btn" class="px-4 py-2 text-sm font-medium bg-emerald-700 text-white">A) Spa cálido</button>
+      <button id="heroB_btn" class="px-4 py-2 text-sm font-medium">B) Minimal beige</button>
+    </div>
+  </div>
+
+  <!-- Fondo Variante A: spa cálido (madera/velas) -->
+  <div id="heroA_bg" class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1558222217-eda4e4bbfdb1?q=80&w=2000&auto=format&fit=crop')] bg-cover bg-center bg-fixed opacity-40"></div>
+  <!-- Fondo Variante B: minimal beige (textura suave) -->
+  <div id="heroB_bg" class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1612152607435-9d021b530b0f?q=80&w=2000&auto=format&fit=crop')] bg-cover bg-center bg-fixed opacity-40 hidden"></div>
+
+  <div class="relative mx-auto max-w-6xl px-4">
+    <div class="glass rounded-3xl p-8 md:p-12 shadow-xl border border-white/40">
+      <p class="text-xs uppercase tracking-[0.2em] text-emerald-700 font-semibold">Bienestar • Confidencialidad • Profesionalismo</p>
+      <h1 class="mt-3 text-3xl md:text-5xl font-extrabold leading-tight">Masajes de relajación y descontracturantes <span class="text-emerald-700">de cuerpo completo</span></h1>
+      <p class="mt-4 text-base md:text-lg text-neutral-700">Atención para mujeres, hombres y <span class="font-semibold">parejas</span>. Ideal para deportistas y profesionales con alta exigencia física, emocional y laboral. Consulta en <strong>Nueva Providencia 1881</strong> o <strong>a domicilio</strong>.</p>
+      <div class="mt-6 flex flex-col sm:flex-row gap-3">
+        <a href="#servicios" class="inline-flex items-center justify-center rounded-2xl bg-emerald-700 text-white px-6 py-3 font-semibold">Ver servicios</a>
+        <a href="#contacto" class="inline-flex items-center justify-center rounded-2xl ring-1 ring-emerald-700 text-emerald-700 px-6 py-3 font-semibold bg-white">Agendar</a>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+  (function(){
+    const A_btn = document.getElementById('heroA_btn');
+    const B_btn = document.getElementById('heroB_btn');
+    const A_bg = document.getElementById('heroA_bg');
+    const B_bg = document.getElementById('heroB_bg');
+    function setA(){
+      A_bg.classList.remove('hidden');
+      B_bg.classList.add('hidden');
+      A_btn.classList.add('bg-emerald-700','text-white');
+      B_btn.classList.remove('bg-emerald-700','text-white');
+    }
+    function setB(){
+      B_bg.classList.remove('hidden');
+      A_bg.classList.add('hidden');
+      B_btn.classList.add('bg-emerald-700','text-white');
+      A_btn.classList.remove('bg-emerald-700','text-white');
+    }
+    A_btn&&A_btn.addEventListener('click',setA);
+    B_btn&&B_btn.addEventListener('click',setB);
+  })();
+</script>
+
+  <!-- Servicios -->
+  <section id="servicios" class="py-14">
+    <div class="mx-auto max-w-6xl px-4">
+      <h2 class="text-2xl md:text-3xl font-bold">Servicios</h2>
+      <p class="mt-2 text-neutral-600">Terapias profesionales enfocadas en alivio de contracturas, descanso profundo y recuperación.</p>
+      <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Card template -->
+        <div class="rounded-3xl bg-white p-6 shadow border border-black/5">
+          <img src="https://images.unsplash.com/photo-1589968078181-c0e2210c14a6?q=80&w=600&auto=format&fit=crop" alt="Masaje de relajación" class="w-full h-32 object-cover rounded-2xl mb-3">
+          <h3 class="font-semibold text-lg">Masaje de Relajación Profesional</h3>
+          <p class="mt-2 text-sm text-neutral-700">Movimientos envolventes y presión moderada para desestresar cuerpo y mente.</p>
+        </div>
+        <div class="rounded-3xl bg-white p-6 shadow border border-black/5">
+          <img src="https://images.unsplash.com/photo-1603398938378-e54eab446dde?q=80&w=600&auto=format&fit=crop" alt="Masaje mixto" class="w-full h-32 object-cover rounded-2xl mb-3">
+          <h3 class="font-semibold text-lg">Masaje Mixto (relajación + descontracturante)</h3>
+          <p class="mt-2 text-sm text-neutral-700">Combinación precisa para liberar tensiones profundas y mejorar movilidad.</p>
+        </div>
+        <div class="rounded-3xl bg-white p-6 shadow border border-black/5">
+          <img src="https://images.unsplash.com/photo-1546483875-ad9014c88eba?q=80&w=600&auto=format&fit=crop" alt="Masaje deportivo" class="w-full h-32 object-cover rounded-2xl mb-3">
+          <h3 class="font-semibold text-lg">Masaje Deportivo</h3>
+          <p class="mt-2 text-sm text-neutral-700">Enfoque funcional para rendimiento y recuperación muscular.</p>
+        </div>
+        <div class="rounded-3xl bg-white p-6 shadow border border-black/5">
+          <img src="https://images.unsplash.com/photo-1604882737205-0e3138585e63?q=80&w=600&auto=format&fit=crop" alt="Drenaje linfático" class="w-full h-32 object-cover rounded-2xl mb-3">
+          <h3 class="font-semibold text-lg">Drenaje Linfático</h3>
+          <p class="mt-2 text-sm text-neutral-700">Estimula la circulación linfática, reduce inflamación y pesadez.</p>
+        </div>
+        <div class="rounded-3xl bg-white p-6 shadow border border-black/5">
+          <img src="https://images.unsplash.com/photo-1620841697004-89d4a9d6bf20?q=80&w=600&auto=format&fit=crop" alt="Masaje para embarazadas" class="w-full h-32 object-cover rounded-2xl mb-3">
+          <h3 class="font-semibold text-lg">Masaje para Embarazadas</h3>
+          <p class="mt-2 text-sm text-neutral-700">Alivio seguro y reconfortante para espalda, caderas y piernas.</p>
+        </div>
+        <div class="rounded-3xl bg-white p-6 shadow border border-black/5">
+          <img src="https://images.unsplash.com/photo-1612715171116-77b0f3ba0905?q=80&w=600&auto=format&fit=crop" alt="Post-cirugía estética" class="w-full h-32 object-cover rounded-2xl mb-3">
+          <h3 class="font-semibold text-lg">Post-Cirugía Estética Corporal</h3>
+          <p class="mt-2 text-sm text-neutral-700">Soporte especializado para la recuperación post-operatoria.</p>
+        </div>
+      </div>
+      <div class="mt-8">
+        <a href="#contacto" class="inline-flex rounded-2xl bg-emerald-700 text-white px-6 py-3 font-semibold">Quiero reservar</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Parejas -->
+  <section id="parejas" class="py-14 bg-white/70 border-y border-black/5">
+    <div class="mx-auto max-w-6xl px-4">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-bold">Atención Especial para Parejas</h2>
+          <p class="mt-3 text-neutral-700">Sesiones diseñadas para <strong>conexión y calma compartida</strong>: hombre+mujer · mujer+mujer · hombre+hombre. Incluye detalles de cortesía como <em>café, galletas, champagne</em> y música relajante.</p>
+          <ul class="mt-4 list-disc pl-5 text-neutral-700 text-sm space-y-1">
+            <li>Protocolos de higiene y confidencialidad.</li>
+            <li>Rituales de respiración y sincronía.</li>
+            <li>Opciones en consulta o a domicilio.</li>
+          </ul>
+          <a href="#contacto" class="mt-6 inline-flex rounded-2xl bg-emerald-700 text-white px-6 py-3 font-semibold">Consultar disponibilidad</a>
+        </div>
+        <div class="rounded-3xl h-64 md:h-80 bg-[url('https://images.unsplash.com/photo-1556228720-195a672e8a03?q=80&w=1600&auto=format&fit=crop')] bg-cover bg-center shadow-inner"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonios -->
+  <section id="testimonios" class="py-14">
+    <div class="mx-auto max-w-6xl px-4">
+      <h2 class="text-2xl md:text-3xl font-bold">Testimonios</h2>
+      <div class="mt-6 grid md:grid-cols-3 gap-6">
+        <figure class="rounded-3xl bg-white p-6 border border-black/5 shadow">
+          <blockquote class="text-sm text-neutral-700">“Llegué con contracturas y salí nueva. El masaje mixto es perfecto.”</blockquote>
+          <figcaption class="mt-3 text-xs text-neutral-500">— Cliente, 35</figcaption>
+        </figure>
+        <figure class="rounded-3xl bg-white p-6 border border-black/5 shadow">
+          <blockquote class="text-sm text-neutral-700">“Profesional, puntual y muy cuidadoso. Dormí como nunca.”</blockquote>
+          <figcaption class="mt-3 text-xs text-neutral-500">— Cliente, 41</figcaption>
+        </figure>
+        <figure class="rounded-3xl bg-white p-6 border border-black/5 shadow">
+          <blockquote class="text-sm text-neutral-700">“Mi embarazo fue más llevadero gracias a sus sesiones.”</blockquote>
+          <figcaption class="mt-3 text-xs text-neutral-500">— Cliente, 30</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ubicación / Contacto -->
+  <section id="ubicacion" class="py-14 bg-white">
+    <div class="mx-auto max-w-6xl px-4">
+      <h2 class="text-2xl md:text-3xl font-bold">Ubicación</h2>
+      <p class="mt-2 text-neutral-700">Consulta privada en <strong>Nueva Providencia #1881</strong>, Metro Pedro de Valdivia (salida Marchant Pereira). Atención también a domicilio.</p>
+      <div class="mt-6 grid md:grid-cols-2 gap-6 items-start">
+        <div class="rounded-3xl overflow-hidden border border-black/5 shadow">
+          <iframe title="mapa" class="w-full h-72" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Nueva%20Providencia%201881,%20Providencia&output=embed"></iframe>
+        </div>
+        <div id="contacto" class="rounded-3xl p-6 glass border border-black/5 shadow">
+          <h3 class="font-semibold text-lg">Agenda tu sesión</h3>
+          <form name="contacto" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="mt-4 grid grid-cols-1 gap-3">
+            <input type="hidden" name="form-name" value="contacto" />
+            <p class="hidden">
+              <label>Don’t fill this out: <input name="bot-field" /></label>
+            </p>
+            <input class="border rounded-xl px-3 py-2" name="nombre" placeholder="Nombre y Apellido" required>
+            <input class="border rounded-xl px-3 py-2" name="telefono" placeholder="Teléfono WhatsApp" required>
+            <input class="border rounded-xl px-3 py-2" name="email" type="email" placeholder="Email (opcional)">
+            <select class="border rounded-xl px-3 py-2" name="servicio" required>
+              <option value="" disabled selected>Selecciona un servicio</option>
+              <option>Relajación</option>
+              <option>Mixto (relajación + descontracturante)</option>
+              <option>Deportivo</option>
+              <option>Drenaje linfático</option>
+              <option>Embarazadas</option>
+              <option>Post-cirugía estética</option>
+              <option>Parejas</option>
+            </select>
+            <textarea class="border rounded-xl px-3 py-2" name="mensaje" rows="4" placeholder="Cuéntame disponibilidad y preferencias"></textarea>
+            <button class="mt-1 rounded-2xl bg-emerald-700 text-white px-5 py-3 font-semibold">Enviar</button>
+          </form>
+          <p class="mt-4 text-sm text-neutral-600">O escríbeme directo por WhatsApp.</p>
+          <a href="https://wa.me/56965747615" target="_blank" class="inline-flex mt-2 rounded-2xl ring-1 ring-emerald-700 text-emerald-700 px-4 py-2">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-10 text-center text-sm text-neutral-500">
+    <p>© <span id="y"></span> Nuevo Estudio de Masajes · Privacidad · Términos</p>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/56965747615" target="_blank" class="fixed bottom-5 right-5 rounded-full shadow-lg bg-emerald-700 text-white px-5 py-3 font-semibold">Reservar por WhatsApp</a>
+
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
